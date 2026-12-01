@@ -2,7 +2,7 @@
 
 Leiga Sprint 2612 · Developer Center
 Type: Story (feature)
-Status at codegen: In Product Design
+Status at codegen: In QA
 Assignee: Queenie (QA)
 Epic: Location-Based Service - Local Discovery
 Domain: location
