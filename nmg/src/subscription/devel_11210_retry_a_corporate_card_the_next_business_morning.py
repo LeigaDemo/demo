@@ -2,7 +2,7 @@
 
 Leiga Sprint 2612 · Developer Center
 Type: Story (feature)
-Status at codegen: In Product Design
+Status at codegen: In QA
 Assignee: JING (Marketing)
 Epic: Digital Subscription - Membership Growth
 Domain: subscription
