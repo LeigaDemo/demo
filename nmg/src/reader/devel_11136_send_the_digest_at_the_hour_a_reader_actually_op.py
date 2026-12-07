@@ -3,7 +3,7 @@
 Leiga Sprint 2612 · Developer Center
 Type: Story (feature)
 Status at codegen: In QA
-Assignee: Queenie (QA)
+Assignee: Evelyn (Dev)
 Epic: Mobile Apps - Reader Engagement
 Domain: reader
 
