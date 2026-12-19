@@ -9,4 +9,4 @@
 | DEVEL-11122 | Story | reader | `nmg/src/reader/devel_11122_resume_an_audio_story_from_the_lock_screen.py` | In QA |
 | DEVEL-11131 | Story | reader | `nmg/src/reader/devel_11131_hold_a_breaking_alert_that_lands_in_quiet_hours.py` | In QA |
 | DEVEL-11136 | Story | reader | `nmg/src/reader/devel_11136_send_the_digest_at_the_hour_a_reader_actually_op.py` | In QA |
-| DEVEL-11141 | Story | reader | `nmg/src/reader/devel_11141_tell_a_writer_why_their_comment_was_held.py` | In Product Design |
+| DEVEL-11141 | Story | reader | `nmg/src/reader/devel_11141_tell_a_writer_why_their_comment_was_held.py` | In QA |
